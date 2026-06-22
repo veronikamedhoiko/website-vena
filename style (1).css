@@ -1,0 +1,271 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+.hero{
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed,
+    #ec4899);
+    color:white;
+
+    padding:60px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.hero-text h1{
+    font-size:60px;
+    margin:15px 0;
+}
+
+.profile-card{
+    background:white;
+    color:#333;
+    width:320px;
+    text-align:center;
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.profile-card img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #2563eb;
+}
+
+.profile-card h2{
+    margin-top:15px;
+}
+
+.profile-card h3{
+    color:#2563eb;
+}
+
+.navbar{
+    background:white;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+
+    padding:20px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.navbar button{
+    border:none;
+    background:#f1f5f9;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.navbar button:hover{
+    background:#2563eb;
+    color:white;
+}
+
+main{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+.content{
+    display:none;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.content.active{
+    display:block;
+}
+
+.content h2{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.content p{
+    line-height:1.8;
+}
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    gap:30px;
+}
+
+.hero-text h1{
+    font-size:42px;
+}
+
+.profile-card{
+    width:100%;
+}
+
+}
+
+.custom-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+.custom-table th{
+    background:#2563eb;
+    color:white;
+    padding:12px;
+    text-align:left;
+}
+
+.custom-table td{
+    border:1px solid #ddd;
+    padding:12px;
+}
+
+.custom-table tr:nth-child(even){
+    background:#f8fafc;
+}
+
+.task-image{
+    width:100%;
+    max-width:700px;
+    display:block;
+    margin:20px auto;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+/* --- Wadah Utama Flowchart agar Posisi di Tengah Card --- */
+.flowchart-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 0;
+}
+
+/* --- Desain Dasar Semua Balok/Simbol Flowchart --- */
+.fc-node {
+    width: 260px;
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+
+.fc-start, .fc-end {
+    background-color: #10b981; 
+    border: 2px solid #047857;
+    border-radius: 30px;
+}
+
+
+.fc-io {
+    background-color: #3b82f6; 
+    border: 2px solid #1d4ed8;
+    transform: skewX(-15deg); 
+}
+
+.fc-io {
+    font-style: normal; 
+}
+
+
+.fc-process {
+    background-color: #f59e0b; 
+    border: 2px solid #b45309;
+}
+
+
+.fc-arrow {
+    width: 2px;
+    height: 25px;
+    background-color: #64748b;
+    position: relative;
+    margin: 4px 0;
+}
+
+.fc-arrow::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 7px solid #64748b;
+}
+
+.task-card{
+    background:#ffffff;
+    padding:25px;
+    margin-top:25px;
+    border-radius:18px;
+    border-left:6px solid #2563eb;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.task-card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.task-card h4{
+    color:#7c3aed;
+    margin-top:15px;
+}
+
+.task-card p,
+.task-card li{
+    line-height:1.8;
+}
+
+pre{
+    background:#0f172a;
+    color:white;
+    padding:20px;
+    border-radius:12px;
+    overflow-x:auto;
+}
+
+
+
